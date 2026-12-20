@@ -1,17 +1,17 @@
-title: Estrogen.qzz.io
-icon: https://www.drugs.com/images/pills/mmx/t109428f/estradiol-2-mg-b-887-2-79391.jpg
+title: example.lol
+icon: https://www.example.lol/picture.png
 services:
   Watch:
     - title: Jellyfin
-      description: Website for watching files on estrogen.qzz.io's main server
-      link: 'https://play.estrogen.qzz.io'
+      description: Website for watching files on example.lol's main server
+      link: 'https://play.example.lol'
       icon:
         name: simple-icons:jellyfin
         wrap: true
         color: '#3dbcf3'
     - title: Plex
-      description: Website to watch files on estrogen.qzz.io's main server. This service works best on TVs and Media Players
-      link: 'https://plex.estrogen.qzz.io'
+      description: Website to watch files on example.lol's main server. This service works best on TVs and Media Players
+      link: 'https://plex.example.lol'
       icon:
         name: simple-icons:plex
         wrap: true
@@ -20,25 +20,25 @@ services:
   Request:
     - title: Ombi
       description: A website to request shows to be added to the server
-      link: 'https://ombi.estrogen.qzz.io'
+      link: 'https://ombi.example.lol'
       icon:
         link: 'https://ombi.io/img/logo-orange-small.png'
         wrap: true
     - title: Sonarr
       description: TV and Anime management software
-      link: 'https://sonarr.estrogen.qzz.io'
+      link: 'https://sonarr.example.lol'
       icon:
         name: simple-icons:sonarr
         wrap: true
     - title: Radarr
       description: Movie Management Software
-      link: 'https://radarr.estrogen.qzz.io'
+      link: 'https://radarr.example.lol'
       icon:
         name: simple-icons:radarr
         wrap: true
     - title: Bazarr
       description: Subtitle Management Software
-      link: 'https://bazarr.estrogen.qzz.io'
+      link: 'https://bazarr.example.lol'
       icon:
         name: simple-icons:radarr
         wrap: true

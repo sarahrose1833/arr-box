@@ -4,8 +4,6 @@ A Docker Compose setup for a self-hosted media server and \*arr automation stack
 
 ## Included Services
 
-All 13 services defined in `compose.yaml`:
-
 | Service | Container | Purpose | Ports |
 | :--- | :--- | :--- | :--- |
 | **Prowlarr** | `prowlarr` | Indexer manager | `9696:9696` |
@@ -46,8 +44,6 @@ All containers store persistent data under `/media`, except `mafl`, which mounts
 └── TV/
 ```
 
-The repository also includes `mafl/` (dashboard config), `tailscale-state/`, `compose.yaml`, and `setup.sh`.
-
 ## Prerequisites
 
 * **Fedora** (`setup.sh` uses `dnf5` syntax and targets Fedora 44)
@@ -84,7 +80,7 @@ Before starting the stack:
 * **Timezone & Permissions:** Override `PUID`, `PGID`, and `TZ` in a `.env` file or directly in `compose.yaml` (defaults: `PUID=1000`, `PGID=1000`, `TZ=Etc/UTC`).
 * **qBittorrent VPN:** Place your WireGuard config inside `/media/config/qbittorrent/` and verify `LAN_NETWORK` matches your local subnet (default: `192.168.1.0/24`). Make sure WireGuard is properly configured before torrenting to avoid ISP notices.
 * **Doplarr (optional):** Fill in `DISCORD__TOKEN`, `OVERSEERR__API`, `RADARR__API`, and `SONARR__API`. Internal URLs are preconfigured using Docker service names (`http://overseerr:5055`, `http://radarr:7878`, `http://sonarr:8989`).
-* **Mafl Dashboard (optional):** Edit `mafl/config.yml` to replace the existing `estrogen.qzz.io` links and router/NAS entries with your own URLs and services.
+* **Mafl Dashboard (optional):** Edit `mafl/config.yml` to replace `example.lol` links and router/NAS entries with your own URLs and services.
 * **Optional Services:** Comment out any services you don't need (for example, `ombi` if you use `doplarr`/`overseerr`, or either `plex` or `jellyfin`).
 
 ### 5. Start the stack
@@ -122,7 +118,6 @@ Once running, the web UIs are available on your host IP at:
 ## Notes
 
 * **Reverse Proxy:** No reverse proxy (such as Nginx Proxy Manager) is included in `compose.yaml`; configure one separately if exposing services over HTTPS.
-* **State & Config Safety:** Verify no personal state, database files, or secrets are tracked inside `tailscale-state/` or `config/` before publishing forks.
 
 ## License
 
